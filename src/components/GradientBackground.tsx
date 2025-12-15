@@ -108,7 +108,7 @@ function NeuralNetwork({ mouseX, mouseY }: NeuralNetworkProps) {
 
               // Mouse proximity effect (stronger near cursor)
               float mouseInfluence = smoothstep(0.4, 0.0, distNodeMouse);
-              float baseVisibility = 0.10 + mouseInfluence * 0.90;
+              float baseVisibility = 0.30 + mouseInfluence * 0.90;
 
               // Color based on layer depth (slowed color transition)
               float layerProgress = layer / gridSize;
@@ -138,7 +138,7 @@ function NeuralNetwork({ mouseX, mouseY }: NeuralNetworkProps) {
 
                   // Dropout: 20% chance to skip this connection (neural network regularization!)
                   float connectionHash = hash(vec2(layer * 100.0 + node, nextLayer * 100.0 + nextNode));
-                  if(connectionHash < 0.2) continue; // 20% dropout rate
+                  if(connectionHash < 0.4) continue; // 20% dropout rate
 
                   float nextNodeY = (nextNode + 0.5) / nextNodesInLayer;
                   vec2 nextOffset = vec2(

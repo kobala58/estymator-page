@@ -1,5 +1,6 @@
 @import './css-theme-colors.css';
 @import 'tailwindcss';
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 
 @theme {
   /* Navy palette (Oxford/Tanzanite) */
@@ -13,7 +14,7 @@
   --color-navy-700: #0A2C40;
   --color-navy-800: #071F2D;
   --color-navy-900: #04111A;
-  --color-navy-950: #0001B2E;
+  --color-navy-950: #001B2E;
 
   /* Sand palette (beige/warm) */
   --color-sand-50: #FCFAF8;
@@ -58,6 +59,10 @@
   --font-size-display: clamp(4rem, 8vw, 12rem);
   --font-size-heading: clamp(2.5rem, 5vw, 4.5rem);
   --font-size-body-large: clamp(1.25rem, 2vw, 1.5rem);
+
+  /* Font families */
+  --font-montserrat: 'Montserrat', sans-serif;
+  --font-open-sans: 'Open Sans', sans-serif;
 }
 
 @layer base {
